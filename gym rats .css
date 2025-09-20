@@ -1,0 +1,23 @@
+body{
+    background-image:url(img/mountain.webp);
+    background-size: cover;
+}
+
+*{
+    box-sizing: border-box;
+}
+.column{
+    float: left;
+    width: 33.33%;
+    padding-left: 10px;
+}
+.row::after{
+    content: "";
+    display: table;
+    clear: both;
+
+}
+.one{
+    background-color: black;
+    color: white;
+}
